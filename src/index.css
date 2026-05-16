@@ -1,0 +1,24 @@
+@plugin "daisyui";
+@import "tailwindcss";
+@plugin './hero.js';
+/* Note: You may need to change the path to fit your project structure */
+@source '../node_modules/@heroui/theme/dist/**/*.{js,ts,jsx,tsx}';
+@custom-variant dark (&:is(.dark *));
+
+@font-face {
+    font-family: 'cairo-R';
+    src: url('../src/static/Cairo-Regular.ttf');
+}
+.signup-hero
+{
+background-image: linear-gradient(rgba(20, 71, 230, 0.8), rgba(20, 71, 230, 0.8)), url(../src/assets/signup-bg-DGRfriy9.png);
+
+}
+:root{
+    --Font-family-R: 'cairo-R';
+}
+body{
+    background-color: #F0F2F5;
+    font-family:var(--Font-family-R);
+    
+}
